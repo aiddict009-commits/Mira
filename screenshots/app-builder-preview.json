@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Hard Drawn",
+      "hasCanvas": true,
+      "bodyTextLen": 221,
+      "bodyTextHash": "e6f73419b60c1d9063517078f9fde477c1b16774b4b8f910926a41e94f7cd89c",
+      "bodyTextPrefix": "HARD DRAWN Mira Quill JSON A hard-drawn character, stored as Thr",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Hard Drawn",
+      "hasCanvas": true,
+      "bodyTextLen": 153,
+      "bodyTextHash": "80cf781b0ed50a5db71f782f1494bddf47abe19eb44daf2894ca27d1466f7403",
+      "bodyTextPrefix": "HARD DRAWN Mira Quill JSON A hard-drawn character, stored as Thr",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
