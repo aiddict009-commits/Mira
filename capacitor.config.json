@@ -1,0 +1,6 @@
+{
+  "appId": "com.miraquill.privatecompanion",
+  "appName": "Mira Quill",
+  "webDir": ".output/public",
+  "bundledWebRuntime": false
+}
