@@ -1,0 +1,70 @@
+@import "tailwindcss";
+@import "@fontsource-variable/fraunces/wght.css";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+
+@theme {
+  --color-paper: #efe6d4;
+  --color-paper-deep: #e3d5bb;
+  --color-ink: #1c1712;
+  --color-wash: #6f6256;
+  --color-rule: #d5c7b0;
+  --color-seal: #c4492c;
+  --color-ink-charcoal: #1c1712;
+  --color-ink-indigo: #243456;
+  --color-ink-sepia: #6a4324;
+  --color-ink-vine: #1e3d2c;
+  --font-display: "Fraunces Variable", "Iowan Old Style", Palatino, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --text-micro: 0.625rem;
+  --text-tiny: 0.5625rem;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  html,
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-mono);
+  }
+
+  ::selection {
+    background: var(--color-seal);
+    color: var(--color-paper);
+  }
+}
+
+@utility sketch-rules {
+  background-color: var(--color-paper);
+  background-image:
+    linear-gradient(
+      to right,
+      transparent 1.35rem,
+      color-mix(in srgb, var(--color-seal) 70%, transparent) 1.35rem,
+      color-mix(in srgb, var(--color-seal) 70%, transparent) 1.5rem,
+      transparent 1.5rem
+    ),
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent 1.85rem,
+      var(--color-rule) 1.85rem,
+      var(--color-rule) calc(1.85rem + 1px)
+    );
+  background-position: 0 0.4rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
